@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="../retoOperadores/retoOperadores.csproj" Id="6cdbb62c-c763-4102-81b3-a035cc12e1bb" />
+  <Project Path="retoTipoDeDatos.csproj" />
+</Solution>

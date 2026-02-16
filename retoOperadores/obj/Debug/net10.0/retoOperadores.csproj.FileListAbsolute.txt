@@ -1,0 +1,14 @@
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\bin\Debug\net10.0\retoOperadores.exe
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\bin\Debug\net10.0\retoOperadores.deps.json
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\bin\Debug\net10.0\retoOperadores.runtimeconfig.json
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\bin\Debug\net10.0\retoOperadores.dll
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\bin\Debug\net10.0\retoOperadores.pdb
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\obj\Debug\net10.0\retoOperadores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\obj\Debug\net10.0\retoOperadores.AssemblyInfoInputs.cache
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\obj\Debug\net10.0\retoOperadores.AssemblyInfo.cs
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\obj\Debug\net10.0\retoOperadores.csproj.CoreCompileInputs.cache
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\obj\Debug\net10.0\retoOperadores.dll
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\obj\Debug\net10.0\refint\retoOperadores.dll
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\obj\Debug\net10.0\retoOperadores.pdb
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\obj\Debug\net10.0\retoOperadores.genruntimeconfig.cache
+C:\Users\panes\OneDrive\Desktop\actividad3.3Liliana\retoOperadores\obj\Debug\net10.0\ref\retoOperadores.dll
